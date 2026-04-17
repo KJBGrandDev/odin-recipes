@@ -33,22 +33,9 @@ odin-recipes/
     └── class_waffles.html
 ```
 
-## Skills Demonstrated
+## Activity Demonstrated
 
 - HTML document structure
 - Navigation with hyperlinks
 - Semantic HTML elements
 - File organization and linking
-
-## Future Enhancements
-
-Possible improvements for this project:
-- Add CSS styling for a more polished design
-- Include recipe images
-- Add nutritional information
-- Create a category or difficulty rating system
-- Implement a search or filter feature
-
-## License
-
-This project is part of the Odin Project curriculum and is free to use for educational purposes.
